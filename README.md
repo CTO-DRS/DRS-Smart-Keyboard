@@ -217,3 +217,7 @@ engines — is original DRS work.
 Copyright © 2026 The DRS Smart Keyboard Project
 
 </div>
+
+---
+
+Part of the [CTO-DRS](https://cto-drs.com/drs-keyboard/) apps: https://cto-drs.com/drs-keyboard/ · جزء من تطبيقات [CTO-DRS](https://cto-drs.com/drs-keyboard/)
